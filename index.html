@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Game & App Hub</title>
+  <title>Game &amp; App Hub</title>
   <style>
     /* Global Styles */
     * {
@@ -27,7 +27,7 @@
     }
 
     /* --- FLAME & LAVA EFFECT --- */
-    
+
     /* Glowing Lava Bed at the Bottom */
     .lava-glow {
       position: absolute;
@@ -94,4 +94,86 @@
     .ember:nth-child(5) { left: 80%; width: 8px; height: 8px; animation-delay: 1.1s; animation-duration: 3.5s; }
     .ember:nth-child(6) { left: 92%; width: 4px; height: 4px; animation-delay: 1.9s; animation-duration: 2.2s; }
 
-    @
+    @keyframes floatUp {
+      0% { opacity: 0; transform: translateY(0) scale(1); }
+      20% { opacity: 1; }
+      100% { opacity: 0; transform: translateY(-300px) scale(0.3); }
+    }
+
+    /* --- CONTENT --- */
+
+    .content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      max-width: 480px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+      text-shadow: 0 0 12px rgba(255, 136, 0, 0.8);
+      text-align: center;
+    }
+
+    .subtitle {
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 32px;
+      text-align: center;
+    }
+
+    .game-list {
+      list-style: none;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .game-link {
+      display: block;
+      padding: 18px 24px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 140, 0, 0.4);
+      border-radius: 12px;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 600;
+      text-align: center;
+      backdrop-filter: blur(4px);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .game-link:hover,
+    .game-link:focus {
+      background: rgba(255, 140, 0, 0.18);
+      box-shadow: 0 0 20px rgba(255, 140, 0, 0.5);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <div class="lava-glow"></div>
+  <div class="flame-wave"></div>
+  <div class="flame-wave layer2"></div>
+  <div class="ember"></div>
+  <div class="ember"></div>
+  <div class="ember"></div>
+  <div class="ember"></div>
+  <div class="ember"></div>
+  <div class="ember"></div>
+
+  <div class="content">
+    <h1>Game &amp; App Hub</h1>
+    <p class="subtitle">Pick a game to play</p>
+    <ul class="game-list">
+      <li><a class="game-link" href="heads-up/">Heads Up!</a></li>
+      <li><a class="game-link" href="platformer/">Ember Run</a></li>
+    </ul>
+  </div>
+</body>
+</html>
