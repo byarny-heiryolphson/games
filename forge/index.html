@@ -100,6 +100,12 @@
     .card ul { padding-left: 20px; }
     .card li + li { margin-top: 6px; }
 
+    .story p { font-size: 1.05rem; }
+    .story .lead { font-size: 1.15rem; font-style: italic; color: #ffe2b8; }
+    .story .closer { margin-top: 18px; font-size: 1.2rem; font-weight: 700; }
+    .story .closer a { color: #ffcc66; text-decoration: none; text-shadow: 0 0 10px rgba(255, 136, 0, 0.7); }
+    .story .closer a:hover, .story .closer a:focus { color: #ffffff; }
+
     .steps { list-style: none; padding: 0 !important; counter-reset: step; }
     .steps li { counter-increment: step; position: relative; padding-left: 40px; }
     .steps li + li { margin-top: 14px; }
@@ -153,15 +159,13 @@
     <p class="tagline">Custom 3D Design &amp; Printing</p>
     <p class="subtitle">From idea to object: I model it in CAD and print it for you. Bring a broken part, a sketch or a gadget idea that doesn&rsquo;t exist yet.</p>
 
-    <!-- TODO: replace this blurb with your own experience -->
-    <section class="card">
-      <h2>About my printing</h2>
-      <p>I've been designing and 3D printing for [X years], making everything from replacement parts and organizers to custom gifts and prototypes. I model parts in [CAD software] and print on a [printer model].</p>
-      <ul style="margin-top: 12px;">
-        <li><strong>Materials:</strong> PLA, PETG, TPU (flexible) [edit to match]</li>
-        <li><strong>Max print size:</strong> [e.g. 256 &times; 256 &times; 256 mm]</li>
-        <li><strong>Services:</strong> designing from a sketch or photo, recreating broken parts, printing your existing STL/3MF files</li>
-      </ul>
+    <section class="card story">
+      <h2>Why The Forge</h2>
+      <p class="lead">Nothing is permanent. Nothing is perfect. Nothing ever has everything you need, and nothing is (completely) useless either.</p>
+      <p>No matter what, things break. For me, that would be a toy. A Lego. A Nerf gun. For most people, that would be a tool. A piece of art. The idea behind both of those is the same. It is perfect when you get it. It feels like it will last you forever.</p>
+      <p>Then, you realize it&rsquo;s missing something. Then, it chips. Dents. Breaks. Then, you have a choice: get a new one, or pay even more for a support or accessory that always seems to be missing.</p>
+      <p><strong>I&rsquo;m giving you another choice.</strong> Ask me, and I&rsquo;ll do the work for you. I&rsquo;ll rebuild it, part by part. I&rsquo;ll make the accessory, tailored to your needs. I can make it feel perfect again.</p>
+      <p class="closer"><a href="#request">Make the right choice. &darr;</a></p>
     </section>
 
     <section class="card">
